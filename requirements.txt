@@ -1,0 +1,7 @@
+# PyTorch se instala APARTE, antes que este archivo, con CUDA 12.8 (necesario para la RTX 5060 / Blackwell):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+numpy
+matplotlib
+safetensors
+huggingface_hub>=0.23
+gradio

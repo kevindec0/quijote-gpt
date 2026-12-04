@@ -1,0 +1,15 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+
+# Datos que se regeneran con prepare.py
+data/*.bin
+data/quijote_raw.txt
+
+# Salidas del entrenamiento (el modelo se publica en Hugging Face)
+out/*
+!out/perdidas.png
+!out/metricas.json
+
+# Carpeta que crea Gradio si alguien pulsa "Flag"
+.gradio/

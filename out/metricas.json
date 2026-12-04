@@ -1,0 +1,10 @@
+{
+  "mejor_perdida_val": 1.1455,
+  "perplejidad": 3.14,
+  "paso_mejor": 3750,
+  "pasos_entrenados": 5000,
+  "minutos_entrenamiento": 27.5,
+  "parametros": 10809692,
+  "vocab_size": 92,
+  "dispositivo": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}
